@@ -7,7 +7,7 @@ import { INSTAGRAM_HANDLE, INSTAGRAM_URL } from "@/lib/data/config";
 import { getLatestProducts } from "@/lib/data/products";
 
 export const metadata: Metadata = {
-  title: { absolute: "Boppar & ting – Handgjort återbruk i glas & lera" },
+  title: { absolute: "Boppar & ting – Handgjort återbruk i glas och lera" },
   description:
     "Sladdlösa lampor och unika vaser av återbrukade glasskålar från loppis. För varje såld lampa och (.)(.) vas skänks en del till välgörenhet – oftast Bröstcancerförbundet.",
 };

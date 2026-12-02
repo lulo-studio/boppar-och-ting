@@ -5,7 +5,7 @@ import "@/styles/styles.css";
 export const metadata: Metadata = {
   title: {
     template: "%s – Boppar & ting",
-    default: "Boppar & ting – Handgjort återbruk i glas & lera",
+    default: "Boppar & ting – Handgjort återbruk i glas och lera",
   },
   icons: siteIcons,
 };
