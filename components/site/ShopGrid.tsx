@@ -4,7 +4,7 @@
 // Produktlistning: filter, "Visa sålda", sortering, "Visa fler".
 //   category="lampa" | "vas"  → chips Alla/Tillgängliga/Sålda + "Visa sålda"
 //   category="alla"           → chips Alla/Lampor/Vaser + "Bara tillgängliga"
-//                               + "Visar X av Y" och "Visa fler"
+// Alla visar "Visar X av Y" och "Visa fler" (12 åt gången).
 // Produkterna skickas in från sidan (läses från lib/data när sajten byggs).
 // ==========================================================
 
@@ -134,19 +134,17 @@ export default function ShopGrid({ category, products, pageSize = 12 }: Props) {
           )}
         </div>
 
-        {isAll && (
-          <div className="load-more">
-            <p className="small muted">Visar {shown.length} av {list.length} produkter</p>
-            <button
-              type="button"
-              className="btn btn-outline"
-              hidden={shown.length >= list.length}
-              onClick={() => setVisible((v) => v + pageSize)}
-            >
-              Visa fler
-            </button>
-          </div>
-        )}
+        <div className="load-more">
+          <p className="small muted">Visar {shown.length} av {list.length} produkter</p>
+          <button
+            type="button"
+            className="btn btn-outline"
+            hidden={shown.length >= list.length}
+            onClick={() => setVisible((v) => v + pageSize)}
+          >
+            Visa fler
+          </button>
+        </div>
       </div>
     </section>
   );

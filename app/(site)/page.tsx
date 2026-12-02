@@ -21,18 +21,19 @@ export default function HomePage() {
       <section className="hero">
         <div className="container hero-inner">
           <div className="hero-text">
-            <span className="tag">Handgjort återbruk i glas &amp; lera</span>
+            <span className="tag">Handgjort återbruk i glas och lera</span>
             <h1 className="hero-title">
               Gamla ting<br />
-              <em>Nya liv</em>
+              <em>Nytt liv</em>
             </h1>
             <p className="lead">
-              Jag letar upp bortglömda skålar och vaser på loppis, målar dem för hand och förvandlar dem till sladdlösa
-              lampor och unika vaser. Varje exemplar är unikt och finns bara i ett ex.
+              Jag ger nytt liv åt bortglömda skålar, krukor och vaser. Jag målar och formar dem för hand och förvandlar
+              dem till sladdlösa lampor och unika vaser och krukor. Det finns bara ett av varje.
             </p>
             <div className="btn-row">
-              <Link href="/lampor" className="btn btn-dark">Se lamporna</Link>
-              <a href={INSTAGRAM_URL} className="btn btn-outline" target="_blank" rel="noopener">Följ på Instagram</a>
+              <Link href="/lampor" className="btn btn-dark">Lampor</Link>
+              <Link href="/vaser" className="btn btn-outline">(.)(.) Vaser</Link>
+              <a href={INSTAGRAM_URL} className="btn btn-outline" target="_blank" rel="noopener">Följ mig på Instagram</a>
             </div>
             <ul className="checks">
               <li>Unika exemplar</li>
@@ -61,11 +62,11 @@ export default function HomePage() {
           <div className="category-grid">
             <Link href="/lampor" className="category-card category-card--pink">
               <h3>Lampor</h3>
-              <p>Sladdlösa ljus i återbrukat glas</p>
+              <p>Skålar och vaser som får nytt liv som sladdlösa ljusglimtar i ditt hem.</p>
             </Link>
             <Link href="/vaser" className="category-card category-card--sand">
               <h3>(.)(.) Vaser</h3>
-              <p>Lera, form &amp; en god sak</p>
+              <p>Lera och former som hyllar alla våra vackra kroppar.</p>
             </Link>
           </div>
         </div>
@@ -77,7 +78,7 @@ export default function HomePage() {
           <div className="section-head">
             <div>
               <h2>Just nu i ateljén</h2>
-              <p className="muted">Alla lampor är unika – när de är sålda är de borta.</p>
+              <p className="muted">Varje exemplar är unikt – hitta din favorit innan den hittar hem till någon annan.</p>
             </div>
             <Link href="/produkter" className="link-arrow">Se alla produkter</Link>
           </div>
@@ -93,13 +94,12 @@ export default function HomePage() {
       <section className="section section--pink">
         <div className="container charity">
           <div className="charity-text">
-            <span className="eyebrow">Mer än en vas</span>
+            <span className="eyebrow">Mer än bara återbruk</span>
             <h2 className="h2-lg">Varje lampa och (.)(.) vas gör skillnad</h2>
             <p>
-              För varje såld lampa och (.)(.) vas skänker jag en del till välgörenhet – oftast till Bröstcancerförbundet.
-              Kvittot delar jag alltid på Instagram – öppet och ärligt, så du ser vart pengarna går.
+              För varje såld lampa och (.)(.) vas skänker jag en del till Bröstcancerförbundet. Kvittot delar jag alltid på
+              Instagram, så du ser vart pengarna går.
             </p>
-            <Link href="/produkter" className="btn btn-dark">Se alla produkter</Link>
           </div>
 
           <div className="donation-card">
@@ -117,12 +117,12 @@ export default function HomePage() {
       {/* Process */}
       <section className="section process">
         <div className="container">
-          <h2 className="center">Från loppisfynd till lampa</h2>
+          <h2 className="center">Från loppisfynd till en ny pärla i ditt hem</h2>
           <ol className="steps">
             <li className="step">
               <span className="step-num">1</span>
               <h3>Glaset hittas</h3>
-              <p>Gamla skålar, lampkupor och vaser från loppis får en andra chans.</p>
+              <p>Gamla skålar, vaser och krukor får en andra chans.</p>
             </li>
             <li className="step">
               <span className="step-num step-num--pink">2</span>
@@ -131,7 +131,7 @@ export default function HomePage() {
             </li>
             <li className="step">
               <span className="step-num">3</span>
-              <h3>Ljuset tänds</h3>
+              <h3>Redo att lysa upp din vardag</h3>
               <p>En sladdlös ljuspuck med fjärrkontroll gör den till en lampa du kan ställa var du vill.</p>
             </li>
           </ol>
