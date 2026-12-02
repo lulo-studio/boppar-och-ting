@@ -11,6 +11,10 @@ const nextConfig: NextConfig = {
   // Ingen avslutande snedstreck: /lampor blir out/lampor.html,
   // så gamla adresser som /lampor.html finns kvar som riktiga filer.
   trailingSlash: false,
+
+  // Egen 404-sida i app/global-not-found.tsx (behövs eftersom sajten och
+  // admin har varsin root-layout). Blir out/404.html.
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;
