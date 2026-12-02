@@ -26,7 +26,7 @@
       <div class="m-head"><span class="m-logo"></span><span class="m-brand">Boppar &amp; ting</span><span class="m-btn">Specialbeställ</span></div>
       <div class="m-hero">
         <div>
-          <p class="m-h1">Gamla skålar<br /><em>Nya ljus</em></p>
+          <p class="m-h1">Gamla ting<br /><em>Nya liv</em></p>
           <span class="m-cta">Se lamporna</span>
         </div>
         <span class="m-img"></span>
