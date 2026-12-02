@@ -5,7 +5,7 @@ import ShopGrid from "@/components/site/ShopGrid";
 import { getProducts } from "@/lib/data/products";
 
 export const metadata: Metadata = {
-  title: "(.)(.) Vaser",
+  title: "(.)(.) Vaser & Krukor",
   description:
     "Runda, glada återbrukade krukor och vaser klädda i lufttorkande lera. En del av varje såld vas går till välgörenhet – oftast Bröstcancerförbundet.",
 };
@@ -15,8 +15,8 @@ export default function VaserPage() {
     <main>
       <section className="page-head">
         <div className="container">
-          <p className="breadcrumb"><Link href="/">Hem</Link><span>/</span>(.)(.) Vaser</p>
-          <h1 className="page-title">(.)(.) Vaser</h1>
+          <p className="breadcrumb"><Link href="/">Hem</Link><span>/</span>(.)(.) Vaser &amp; Krukor</p>
+          <h1 className="page-title">(.)(.) Vaser &amp; Krukor</h1>
           <p className="lead">
             Runda, glada återbrukade krukor och vaser klädda i lufttorkande lera – en lekfull hyllning till kroppen.
           </p>

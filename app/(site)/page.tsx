@@ -27,18 +27,19 @@ export default function HomePage() {
               <em>Nytt liv</em>
             </h1>
             <p className="lead">
-              Jag ger nytt liv åt bortglömda skålar, krukor och vaser. Jag målar och formar dem för hand och förvandlar
-              dem till sladdlösa lampor och unika vaser och krukor. Det finns bara ett av varje.
+              Jag ger nytt liv till bortglömda skålar, krukor och vaser. Målar och skulpterar för hand och förvandlar dem
+              till sladdlösa lampor och unika vaser eller krukor. Varje exemplar är unikt och finns bara i ett exemplar.
             </p>
             <div className="btn-row">
               <Link href="/lampor" className="btn btn-dark">Lampor</Link>
-              <Link href="/vaser" className="btn btn-outline">(.)(.) Vaser</Link>
+              <Link href="/vaser" className="btn btn-outline">(.)(.) Vaser &amp; Krukor</Link>
               <a href={INSTAGRAM_URL} className="btn btn-outline" target="_blank" rel="noopener">Följ mig på Instagram</a>
             </div>
             <ul className="checks">
-              <li>Unika exemplar</li>
               <li>Återbruk</li>
-              <li>Stöttar bröstcancerforskningen</li>
+              <li>Unika exemplar</li>
+              <li>Specialbeställningar är möjliga</li>
+              <li>Skänker del av vinst till Cancerförbundet</li>
             </ul>
           </div>
 
@@ -62,11 +63,11 @@ export default function HomePage() {
           <div className="category-grid">
             <Link href="/lampor" className="category-card category-card--pink">
               <h3>Lampor</h3>
-              <p>Skålar och vaser som får nytt liv som sladdlösa ljusglimtar i ditt hem.</p>
+              <p>Skålar och vaser blir återbruk i form av sladdlösa ljusglimtar i ditt hem.</p>
             </Link>
             <Link href="/vaser" className="category-card category-card--sand">
-              <h3>(.)(.) Vaser</h3>
-              <p>Lera och former som hyllar alla våra vackra kroppar.</p>
+              <h3>(.)(.) Vaser &amp; Krukor</h3>
+              <p>Lera och former som representerar alla våra vackra kroppar</p>
             </Link>
           </div>
         </div>

@@ -85,7 +85,7 @@ function ProductDetails({ p }: { p: Product }) {
     <>
       <div className="container">
         <p className="breadcrumb">
-          <Link href={isLamp ? "/lampor" : "/vaser"}>{isLamp ? "Lampor" : "(.)(.) Vaser"}</Link>
+          <Link href={isLamp ? "/lampor" : "/vaser"}>{isLamp ? "Lampor" : "(.)(.) Vaser & Krukor"}</Link>
           <span>/</span>
           {p.name}
         </p>

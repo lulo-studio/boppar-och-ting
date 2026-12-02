@@ -177,6 +177,7 @@ p { margin: 0; }
   font-size: 0.9rem;
   font-weight: 500;
   position: relative;
+  white-space: nowrap;
 }
 .main-nav ul a::after {
   content: "";
@@ -496,7 +497,9 @@ p { margin: 0; }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (max-width: 880px) {
+/* Menyn blir hamburgermeny under 1000px – "(.)(.) Vaser & Krukor" får
+   annars inte plats på en rad. Resten av layouten byter vid 880px. */
+@media (max-width: 1000px) {
   .nav-toggle { display: block; }
   .main-nav {
     position: absolute;
@@ -513,7 +516,9 @@ p { margin: 0; }
   .main-nav.is-open { display: flex; }
   .main-nav ul { flex-direction: column; gap: 16px; }
   .main-nav ul a { font-size: 1.05rem; }
+}
 
+@media (max-width: 880px) {
   .hero-inner,
   .charity { grid-template-columns: 1fr; gap: 40px; }
   .hero { padding-top: 24px; }
@@ -699,7 +704,7 @@ p { margin: 0; }
   text-decoration: none;
 }
 
-@media (max-width: 880px) {
+@media (max-width: 1000px) {
   .main-nav ul a.is-active::after { transform: scaleX(0); }
 }
 @media (max-width: 640px) {

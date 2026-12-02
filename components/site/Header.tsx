@@ -7,7 +7,7 @@ import Logo from "./Logo";
 
 const NAV = [
   { href: "/lampor", label: "Lampor" },
-  { href: "/vaser", label: "(.)(.) Vaser" },
+  { href: "/vaser", label: "(.)(.) Vaser & Krukor" },
   { href: "/om-mig", label: "Om mig" },
   { href: "/valgorenhet", label: "Välgörenhet" },
   { href: "/skotselrad", label: "Skötselråd" },
