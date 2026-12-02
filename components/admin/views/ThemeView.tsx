@@ -34,8 +34,8 @@ function Mock({ id, bar }: { id: ThemeId; bar: string }) {
       </div>
       <div className="m-hero">
         <div>
-          <p className="m-h1">Gamla ting<br /><em>Nya liv</em></p>
-          <span className="m-cta">Se lamporna</span>
+          <p className="m-h1">Gamla ting<br /><em>Nytt liv</em></p>
+          <span className="m-cta">Lampor</span>
         </div>
         <span className="m-img"></span>
       </div>
